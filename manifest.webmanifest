@@ -1,0 +1,1 @@
+{"name": "Matt's Fishing Log by Finn", "short_name": "Fishing Log", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#eaf3f2", "theme_color": "#086b60", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
